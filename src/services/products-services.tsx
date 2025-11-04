@@ -1,4 +1,4 @@
-import { ServiceBase } from "./service-base";
+import { ServiceBase } from "../services/service-base";
 
 export class ProductService extends ServiceBase {
     static getProducts = async () => {
