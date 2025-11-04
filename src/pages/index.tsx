@@ -31,8 +31,6 @@ export default function Home() {
     </div>
   </section>
 
-
-
       <section className={styles.recommended}>
         <h2>🛍️ Recommended Products</h2>
         <div className={styles.grid}>
