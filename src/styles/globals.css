@@ -1,16 +1,16 @@
-@import "tailwindcss";
+
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
 
-@theme inline {
+/* @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
+} */
 
 @media (prefers-color-scheme: dark) {
   :root {
@@ -24,3 +24,221 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Carousel container */
+.carousel .carousel-item {
+  height: 400px;            /* set a fixed height (adjust as needed) */
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel .carousel-item img {
+  object-fit: cover;        /* ensures image covers container */
+  width: 100%;
+  height: 100%;
+}
+
+/* Caption styling */
+.carousel .carousel-caption {
+  background: rgba(0, 0, 0, 0.5);  /* semi-transparent dark background */
+  padding: 1rem;
+  border-radius: 8px;
+  bottom: 20px;                      /* position above the controls */
+}
+
+.carousel .carousel-caption h3 {
+  color: #fff;
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.carousel .carousel-caption p {
+  color: #ddd;
+  font-size: 1rem;
+}
+
+/* Prev/Next controls styling */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);  /* invert icon color for dark background */
+}
+
+.carousel .carousel-control-prev,
+.carousel .carousel-control-next {
+  width: 5%;            /* smaller width so less wide controls */
+}
+
+/* Indicators (dots) styling */
+.carousel .carousel-indicators li {
+  background-color: rgba(255, 255, 255, 0.6);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.carousel .carousel-indicators .active {
+  background-color: #fff;
+  width: 14px;
+  height: 14px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .carousel .carousel-caption {
+    font-size: 0.9rem;
+    padding: 0.75rem;
+    bottom: 15px;
+  }
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0070f3;
+  padding: 10px 30px;
+  color: white;
+}
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+.nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+.nav a:hover {
+  text-decoration: underline;
+}
+
+
+footer {
+  background-color: #f8f9fa; 
+  padding: 40px 20px;
+  margin-top: 50px;
+  color: #212529; 
+  text-align: left;
+  font-family: Arial, sans-serif;
+  border-top: 1px solid #ddd;
+}
+
+
+footer > p {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+footer .about,
+footer .group,
+footer .help,
+footer .consu,
+footer .mail,
+footer .address {
+  display: inline-block;
+  vertical-align: top;
+  margin: 0 30px 20px 0;
+  max-width: 220px;
+}
+
+.fhead {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #343a40;
+}
+
+.flinks {
+  display: block;
+  text-decoration: none;
+  color: #555;
+  font-size: 13px;
+  margin-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+.flinks:hover {
+  color: #0d6efd; 
+}
+
+/* Paragraph inside footer */
+.fpara {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Divider line */
+.line {
+  width: 100%;
+  height: 1px;
+  background: #ddd;
+  margin: 20px 0;
+}
+
+/* Social icons */
+.fsocial {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #343a40;
+}
+
+.ficon i {
+  margin-right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.ficon i:hover {
+  transform: translateY(-3px);
+  color: #0d6efd;
+}
+
+.fadnumb {
+  font-weight: bold;
+  color: #000;
+}
+
