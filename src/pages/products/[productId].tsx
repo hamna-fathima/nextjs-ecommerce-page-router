@@ -3,7 +3,7 @@ import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 import styles from "@/styles/product.module.css";
 import GoToCartButton from "../../components/GoToCartButton";
-import { ProductService } from "../services/products-services";
+import { ProductService } from "../../services/products-services";
 
 export default function ProductDetails() {
   const router = useRouter();
